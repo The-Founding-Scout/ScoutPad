@@ -13,12 +13,12 @@
 </script>
 
 {#if uri}
-  <a href={uri} class="no-underline text-accent flex items-center gap-3 cursor-pointer">
+  <a href={uri} class="no-underline text-accent flex items-center gap-3 cursor-pointer hover:text-foreground font-medium">
     <Icon size={18} />
     <span class="text-lg">{label}</span>
   </a>
 {:else}
-  <button type="button" onclick={onclick} class="no-underline text-accent flex items-center gap-3 cursor-pointer">
+  <button type="button" onclick={onclick} class="no-underline text-accent flex items-center gap-3 cursor-pointer hover:text-foreground font-medium">
     <Icon size={18} />
     <span class="text-lg" >{label}</span>
   </button>
