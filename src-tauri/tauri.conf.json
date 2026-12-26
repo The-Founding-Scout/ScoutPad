@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "scoutpad",
+  "productName": "ScoutPad",
   "version": "0.1.0",
   "identifier": "me.bpxdevjr.scoutpad",
   "build": {
@@ -12,9 +12,13 @@
   "app": {
     "windows": [
       {
-        "title": "scoutpad",
-        "width": 800,
-        "height": 600
+        "title": "",
+        "width": 1000,
+        "height": 700,
+        "titleBarStyle": "Visible",
+        "decorations": true,
+        "resizable": true,
+        "fullscreen": false
       }
     ],
     "security": {
